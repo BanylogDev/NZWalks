@@ -16,6 +16,7 @@ namespace NZWalks.API.Controllers
     //https://localhost:portnumber/api/Regions
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize]
     public class RegionsController : ControllerBase
     {
         // GET ALL REGIONS
